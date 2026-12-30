@@ -1,0 +1,15 @@
+{
+  "community": "Your community name",
+  "region": "State / country",
+  "languages": ["Your language"],
+  "hook": "One-line pride hook in your language",
+  "topics": [
+    {
+      "key": "festival-name",
+      "title": "Title in your language",
+      "story": "Two or three sentences a viewer can understand.",
+      "question": "A question your own people can answer in comments.",
+      "tags": ["HashtagOne", "HashtagTwo"]
+    }
+  ]
+}

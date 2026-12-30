@@ -1,0 +1,8 @@
+{
+  "community": "Sarna",
+  "region": "Jharkhand, India",
+  "languages": ["Hindi", "Nagpuri", "Sadri", "Mundari", "Ho", "Kurukh"],
+  "hook": "जल, जंगल, जमीन — यही हमारी पहचान है। 🌿",
+  "topics": ["sarhul", "pahan", "sarna-sthal", "karam", "kharsawan", "jaipal-singh"],
+  "note": "Topic text lives in caption_kit.py for now; community files will hold it in a future version."
+}
