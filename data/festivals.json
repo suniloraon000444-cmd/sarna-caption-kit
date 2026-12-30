@@ -1,0 +1,12 @@
+{
+  "description": "Festival calendar for Indigenous and Adivasi creators. Dates that follow lunar or seasonal cycles vary by village and year; always confirm locally before posting.",
+  "festivals": [
+    {"name": "Sarhul", "community": "Sarna (Munda, Oraon, Ho and others)", "region": "Jharkhand, India", "season": "Spring, when sal trees flower (around March-April)", "meaning": "Thanksgiving to Dharti Maa and nature; the Sarna new year", "also_called": ["Baha Parab", "Baa Parab", "Khaddi"]},
+    {"name": "Karam", "community": "Sarna and neighbouring communities", "region": "Jharkhand, Odisha, West Bengal, India", "season": "Monsoon to early autumn (around August-September)", "meaning": "Worship of the karam tree; bond between siblings; night-long song and dance in the akhada", "also_called": ["Karam Parab", "Karma"]},
+    {"name": "Mage Parab", "community": "Ho", "region": "Jharkhand, Odisha, India", "season": "Winter (around January-February)", "meaning": "Harvest thanksgiving and remembrance of ancestors", "also_called": ["Maghe"]},
+    {"name": "Sohrai", "community": "Santhal and others", "region": "Jharkhand, West Bengal, India", "season": "After harvest (around November-January)", "meaning": "Thanksgiving for cattle and harvest; Sohrai wall paintings", "also_called": []},
+    {"name": "Matariki", "community": "Maori", "region": "Aotearoa / New Zealand", "season": "Winter solstice (June-July)", "meaning": "Maori new year; remembrance, gratitude and hopes for the year ahead", "also_called": []},
+    {"name": "Inti Raymi", "community": "Quechua and other Andean peoples", "region": "Peru and the Andes", "season": "Winter solstice (24 June)", "meaning": "Festival of the sun and harvest thanksgiving", "also_called": []},
+    {"name": "Sami National Day", "community": "Sami", "region": "Sapmi (Norway, Sweden, Finland, Russia)", "season": "6 February", "meaning": "Celebration of Sami language, culture and rights", "also_called": []}
+  ]
+}
