@@ -44,3 +44,17 @@ region your correction comes from.
 ## License
 
 MIT
+
+## Indigenous Creator Toolkit
+
+This project is growing into a toolkit for Indigenous and Adivasi creators
+worldwide, starting from the Sarna community of Jharkhand:
+
+- `data/festivals.json` — festival calendar (Sarhul, Karam, Mage, Sohrai,
+  Matariki, Inti Raymi, Sami National Day and more)
+- `communities/` — add your own community with a simple JSON template
+- `CONTRIBUTING.md` — respect rules for documenting living traditions
+
+If you create content in a small or Indigenous language, you are welcome
+here. Add your community, correct our mistakes, and help the next creator
+from your village post with confidence.
