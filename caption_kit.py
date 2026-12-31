@@ -62,7 +62,7 @@ def check_hashtags(text):
     """Return hashtag-like words that are missing their leading '#'."""
     words = re.findall(r"[A-Za-z][A-Za-z0-9_]{2,}", text)
     tagged = set(re.findall(r"#([A-Za-z][A-Za-z0-9_]*)", text))
-    return [w for w in words if w not in tagged and w[0].isupper()]
+    return [w for w in words if w not in tagged and re.search(r"[a-z][A-Z]", w)]
 
 
 def main(argv=None):
