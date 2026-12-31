@@ -45,3 +45,13 @@ class TestCheckHashtags(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestV11(unittest.TestCase):
+    def test_new_topics_present(self):
+        for key in ("dhumkuria", "hadiya", "sarna-code", "parha", "naam-alag"):
+            self.assertIn(key, TOPICS)
+
+    def test_nagpuri_hook(self):
+        caption = make_caption("sarhul", nagpuri=True)
+        self.assertIn("हामर पहचान हेके", caption)
