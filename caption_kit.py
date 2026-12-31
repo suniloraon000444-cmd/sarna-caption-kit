@@ -42,15 +42,48 @@ TOPICS = {
         "question": "क्या आपके स्कूल में जयपाल सिंह मुंडा के बारे में पढ़ाया गया था?",
         "tags": ["JaipalSinghMunda", "MarangGomke", "AdivasiCulture", "Jharkhand", "JaiSarna"],
     },
+    "dhumkuria": {
+        "title": "धुमकुड़िया क्या थी?",
+        "story": "धुमकुड़िया गाँव के युवाओं की पाठशाला थी, जहाँ बुज़ुर्ग कहानियों, गीतों और काम के ज़रिए जीवन की सीख देते थे। आज यह परंपरा कई गाँवों में बंद हो रही है।",
+        "question": "आपके गाँव में धुमकुड़िया / गितिओड़ा अब भी चलता है, या बंद हो गया?",
+        "tags": ["Dhumkuria", "SarnaDharma", "JaiSarna", "AdivasiCulture", "Jharkhand"],
+    },
+    "hadiya": {
+        "title": "हड़िया क्यों चढ़ाई जाती है?",
+        "story": "पूजा में हड़िया का अर्पण नशे के लिए नहीं, धरती माँ और पूर्वजों के प्रति कृतज्ञता का प्रतीक है। चावल से बनी यह पारंपरिक पेय-भेंट प्रकृति की देन को लौटाने का भाव है।",
+        "question": "आपके गाँव में पूजा में अर्पण की कौन-सी परंपरा है?",
+        "tags": ["Hadiya", "SarnaPuja", "SarnaDharma", "JaiSarna", "AdivasiCulture"],
+    },
+    "sarna-code": {
+        "title": "सरना कोड क्यों चाहिए?",
+        "story": "2011 की जनगणना में करीब पचास लाख लोगों ने अपना धर्म सरना लिखा, फिर भी जनगणना में सरना का अलग कोड नहीं है। 2020 में झारखंड विधानसभा ने अलग कोड का प्रस्ताव पारित किया था।",
+        "question": "क्या सरना धर्म को अपना अलग कोड मिलना चाहिए?",
+        "tags": ["SarnaCode", "SarnaDharma", "JaiSarna", "AdivasiCulture", "Jharkhand"],
+    },
+    "parha": {
+        "title": "पढ़ा व्यवस्था क्या है?",
+        "story": "पढ़ा व्यवस्था आदिवासी गाँवों की अपनी स्वशासन परंपरा है, जहाँ मुंडा, पाहन और मांझी मिलकर गाँव के फैसले और परंपराएँ संभालते हैं।",
+        "question": "आपके गाँव में पढ़ा व्यवस्था में सबसे बड़ी ज़िम्मेदारी किसकी होती है — मुंडा, पाहन या मांझी?",
+        "tags": ["ParhaVyavastha", "SarnaDharma", "JaiSarna", "AdivasiCulture", "Jharkhand"],
+    },
+    "naam-alag": {
+        "title": "एक जैसी परंपरा, फिर इतने नाम क्यों?",
+        "story": "कहीं सरना, कहीं जाहेर थान, कहीं देसाउली, कहीं ग्राम थान — नाम समुदाय के हिसाब से अलग हैं, लेकिन प्रकृति, जल-जंगल-जमीन और पूर्वजों के प्रति श्रद्धा एक है।",
+        "question": "आपके गाँव में पवित्र स्थान को किस नाम से बुलाते हैं?",
+        "tags": ["SarnaDharma", "JaherThan", "JaiSarna", "AdivasiCulture", "Jharkhand"],
+    },
 }
 
 HOOK = "जल, जंगल, जमीन — यही हमारी पहचान है। 🌿"
 AI_NOTE = "नोट: यह वीडियो AI से बनाया गया है।"
 
 
-def make_caption(topic_key, question=None, ai_note=True):
+NAGPURI_HOOK = "जल, जंगल, जमीन — हामर पहचान हेके। 🌿"
+
+
+def make_caption(topic_key, question=None, ai_note=True, nagpuri=False):
     topic = TOPICS[topic_key]
-    lines = [HOOK, topic["title"], topic["story"],
+    lines = [NAGPURI_HOOK if nagpuri else HOOK, topic["title"], topic["story"],
              question or topic["question"]]
     if ai_note:
         lines.append(AI_NOTE)
@@ -71,6 +104,7 @@ def main(argv=None):
     parser.add_argument("--topic", choices=sorted(TOPICS), help="topic key")
     parser.add_argument("--question", help="custom comment question")
     parser.add_argument("--no-ai-note", action="store_true")
+    parser.add_argument("--nagpuri", action="store_true", help="Nagpuri/Sadri touch in the hook")
     parser.add_argument("--check", help="check a caption for broken hashtags")
     args = parser.parse_args(argv)
 
@@ -86,7 +120,7 @@ def main(argv=None):
         print("सभी hashtags ठीक लग रहे हैं।")
         return 0
     if args.topic:
-        print(make_caption(args.topic, args.question, not args.no_ai_note))
+        print(make_caption(args.topic, args.question, not args.no_ai_note, args.nagpuri))
         return 0
     parser.print_help()
     return 2
